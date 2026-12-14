@@ -21,11 +21,11 @@
       </PackageReference>
       <PackageReference Include="Microsoft.Extensions.Caching.Hybrid" Version="11.1.0" />
       <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
-      <PackageReference Include="NetCord" Version="1.0.0-alpha.480" />
+      <PackageReference Include="NetCord" Version="1.0.0-beta.32" />
       <PackageReference Include="NetCord.Hosting" Version="1.0.0-alpha.480" />
       <PackageReference Include="NetCord.Hosting.AspNetCore" Version="1.0.0-alpha.480" />
       <PackageReference Include="NetCord.Hosting.Services" Version="1.0.0-alpha.480" />
-      <PackageReference Include="NetCord.Services" Version="1.0.0-alpha.480" />
+      <PackageReference Include="NetCord.Services" Version="1.0.0-beta.32" />
       <PackageReference Include="Quartz" Version="3.17.1" />
       <PackageReference Include="Quartz.Extensions.DependencyInjection" Version="3.17.1" />
       <PackageReference Include="Quartz.Extensions.Hosting" Version="3.17.1" />
